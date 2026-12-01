@@ -6,7 +6,7 @@ on:
 
 jobs:
   bcregistry-ui-ci:
-    uses: bcgov/bcregistry-sre/.github/workflows/frontend-ci.yaml@action-checkout-v7
+    uses: pwei1018/bcregistry-sre/.github/workflows/frontend-ci.yaml@action-checkout-v7
     with:
       node_version: "24"
       app_name: "bcregistry"
